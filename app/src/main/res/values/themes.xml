@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.DriveBill" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F4F7FB</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>
