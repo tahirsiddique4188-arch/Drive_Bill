@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DriveBill</string>
+    <string name="accessibility_desc">Automatically taps Send inside WhatsApp right after you tap Send Bill in DriveBill.</string>
+</resources>
